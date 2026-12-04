@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asya Bakes — Brownies, Cookies & More | Pickup in Melur</title>
+<meta name="description" content="Asya Bakes, Melur (near Madurai) — homemade brownies, cookies and more. Local pickup only, no delivery. Order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=atelier-3d-7">
+</head>
+<body>
+
+<!-- Pickup banner -->
+<div class="topbar">
+  <span>📍 Melur, near Madurai &nbsp;•&nbsp; <b>Pickup only — no home / courier delivery</b></span>
+  <a id="topWhats" href="#" target="_blank" rel="noopener">💬 Order on WhatsApp</a>
+</div>
+
+<header class="header">
+  <a class="logo" href="#top">
+    <img class="brand-logo" src="assets/asya-logo.png" alt="Asya Bakes logo">
+    <span class="logo-text">asya <b>bakes.</b><small>HOMEMADE IN MELUR</small></span>
+  </a>
+  <div class="header-actions">
+    <button class="icon-btn" id="searchBtn" aria-label="Search">🔍</button>
+    <button class="cart-btn" id="cartBtn">🛒 Cart <span class="cart-count" id="cartCount">0</span></button>
+  </div>
+  <div class="search-row hidden" id="searchRow">
+    <input id="searchInput" type="search" placeholder="Search brownies, tubs, waffles…" autocomplete="off">
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="hero-edition"><span>THE ASYA BAKES COLLECTION</span><span>✳ &nbsp; MELUR, TAMIL NADU</span></div>
+      <span class="pill"><span class="pill-dot"></span> A LITTLE JOY, BAKED IN MELUR</span>
+      <h1>Good days start with <em>something sweet.</em></h1>
+      <p class="hero-sub">Brownie tubs, cookies and little moments of happiness. Made with love, ready for your next sweet craving.</p>
+      <div class="hero-cta">
+        <a href="#shop" class="btn btn-primary">Explore the menu <span aria-hidden="true">↗</span></a>
+        <a href="#pickup" class="btn btn-ghost">Pickup details <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-badges">
+        <span>✳ &nbsp; MADE WITH LOVE</span><span>✳ &nbsp; PREORDER ONLY</span><span>✳ &nbsp; MELUR PICKUP</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <span class="hero-orbit hero-orbit-one" aria-hidden="true"></span><span class="hero-orbit hero-orbit-two" aria-hidden="true"></span>
+      <div class="hero-image-wrap"><img src="assets/premium-brownie-hero.jpg" alt="Illustrative photograph of a chocolate brownie tub"></div>
+      <div class="hero-brand"><img src="assets/asya-logo.png" alt="Asya Bakes logo"></div>
+      <div class="hero-card"><span class="hero-card-icon">♥</span><span>A little tub of joy<small>ILLUSTRATIVE IMAGE • MADE FOR SWEET MOMENTS</small></span></div>
+    </div>
+  </section>
+
+  <div class="brand-ribbon" aria-label="Homemade treats, preorder for pickup in Melur, no delivery">
+    <div class="brand-ribbon-inner"><span>✳ &nbsp; HOMEMADE WITH LOVE</span><span>✳ &nbsp; A LITTLE MOMENT OF JOY</span><span>✳ &nbsp; PREORDER IN MELUR</span><span>✳ &nbsp; PICKUP ONLY · NO DELIVERY</span></div>
+  </div>
+
+  <!-- OCCASIONS -->
+  <section class="occasions">
+    <span class="section-eyebrow">THE LITTLE EXTRAS</span><h2>There’s always a reason <em>to celebrate.</em></h2>
+    <p>Pick an occasion and we’ll add a sweet note to your order.</p>
+    <div class="occasion-row" id="occasionRow">
+      <button data-occ="Birthday">🎂 Birthday</button>
+      <button data-occ="Anniversary">💕 Anniversary</button>
+      <button data-occ="Office treats">🏢 Office treats</button>
+      <button data-occ="Kids party">🧒 Kids party</button>
+      <button data-occ="Just because">😊 Just because</button>
+    </div>
+  </section>
+
+  <!-- SHOP -->
+  <section id="shop" class="shop">
+    <div class="shop-head">
+      <div><span class="section-eyebrow">01 / THE GOOD STUFF</span><h2>Meet your new <em>favourites.</em></h2><p>Handpicked treats for your happiest cravings.</p></div>
+      <div class="filters" id="filters">
+        <button class="active" data-cat="all">All</button>
+        <button data-cat="brownies">🍫 Brownies</button>
+        <button data-cat="cookies">🍪 Cookies</button>
+        <button data-cat="waffles">🧇 Waffles</button>
+      </div>
+    </div>
+    <div id="carousels"></div>
+    <p class="empty hidden" id="noResults">No items match your search. Try “brownie” or “waffle”! 😊</p>
+  </section>
+
+  <section class="shop" aria-labelledby="moreBakesTitle">
+    <h2 id="moreBakesTitle">🍪 More from Asya’s menu</h2>
+    <p>These treats are shown in Asya’s posters. Ask on WhatsApp for current prices and availability.</p>
+    <div class="carousel">
+      <a class="card enquiry-card" href="https://wa.me/918489279959?text=Hi%20Asya%21%20Please%20tell%20me%20the%20current%20price%20and%20availability%20of%20Classic%20Fudge%20Brownie%20for%20pickup%20in%20Melur." target="_blank" rel="noopener"><img src="assets/classic-fudge.jpg" alt="Classic Fudge Brownie from Asya’s menu" loading="lazy"><div class="card-body"><h4>Classic Fudge Brownie</h4><p class="price">Ask for price ↗</p><p class="note">Preorder for pickup in Melur</p></div></a>
+      <a class="card enquiry-card" href="https://wa.me/918489279959?text=Hi%20Asya%21%20Please%20tell%20me%20the%20current%20price%20and%20availability%20of%20Ragi%20Brownie%20for%20pickup%20in%20Melur." target="_blank" rel="noopener"><img src="assets/ragi-brownie.jpg" alt="Ragi Brownie from Asya’s menu" loading="lazy"><div class="card-body"><h4>Ragi Brownie</h4><p class="price">Ask for price ↗</p><p class="note">Preorder for pickup in Melur</p></div></a>
+      <a class="card enquiry-card" href="https://wa.me/918489279959?text=Hi%20Asya%21%20Please%20tell%20me%20the%20current%20price%20and%20availability%20of%20Butter%20Cookies%20for%20pickup%20in%20Melur." target="_blank" rel="noopener"><img src="assets/butter-cookies.jpg" alt="Butter Cookies from Asya’s menu" loading="lazy"><div class="card-body"><h4>Butter Cookies</h4><p class="price">Ask for price ↗</p><p class="note">Preorder for pickup in Melur</p></div></a>
+      <a class="card enquiry-card" href="https://wa.me/918489279959?text=Hi%20Asya%21%20Please%20tell%20me%20the%20current%20price%20and%20availability%20of%20Ragi%20Cookies%20for%20pickup%20in%20Melur." target="_blank" rel="noopener"><img src="assets/ragi-cookies.jpg" alt="Ragi Cookies from Asya’s menu" loading="lazy"><div class="card-body"><h4>Ragi Cookies</h4><p class="price">Ask for price ↗</p><p class="note">Preorder for pickup in Melur</p></div></a>
+      <a class="card enquiry-card" href="https://wa.me/918489279959?text=Hi%20Asya%21%20Please%20tell%20me%20the%20current%20price%20and%20availability%20of%20Thinai%20Cookies%20for%20pickup%20in%20Melur." target="_blank" rel="noopener"><img src="assets/thinai-cookies.jpg" alt="Thinai Cookies from Asya’s menu" loading="lazy"><div class="card-body"><h4>Thinai Cookies</h4><p class="price">Ask for price ↗</p><p class="note">Preorder for pickup in Melur</p></div></a>
+      <a class="card enquiry-card" href="https://wa.me/918489279959?text=Hi%20Asya%21%20Please%20tell%20me%20the%20current%20price%20and%20availability%20of%20Tea%20Cake%20for%20pickup%20in%20Melur." target="_blank" rel="noopener"><img src="assets/tea-cake.jpg" alt="Tea Cake from Asya’s menu" loading="lazy"><div class="card-body"><h4>Tea Cake</h4><p class="price">Ask for price ↗</p><p class="note">Preorder for pickup in Melur</p></div></a>
+      <a class="card enquiry-card" href="https://wa.me/918489279959?text=Hi%20Asya%21%20Please%20tell%20me%20the%20current%20price%20and%20availability%20of%20Rose%20Milk%20Tea%20Cake%20for%20pickup%20in%20Melur." target="_blank" rel="noopener"><img src="assets/rose-cake.jpg" alt="Rose Milk Tea Cake from Asya’s menu" loading="lazy"><div class="card-body"><h4>Rose Milk Tea Cake</h4><p class="price">Ask for price ↗</p><p class="note">Preorder for pickup in Melur</p></div></a>
+      <a class="card enquiry-card" href="https://wa.me/918489279959?text=Hi%20Asya%21%20Please%20tell%20me%20the%20current%20price%20and%20availability%20of%20Cookie%20Tins%20for%20pickup%20in%20Melur." target="_blank" rel="noopener"><img src="assets/cookie-tins.jpg" alt="Cookie Tins from Asya’s menu" loading="lazy"><div class="card-body"><h4>Cookie Tins</h4><p class="price">Ask for price ↗</p><p class="note">Preorder for pickup in Melur</p></div></a>
+    </div>
+  </section>
+
+  <!-- REVIEWS / STORIES -->
+  <section class="reviews">
+    <span class="section-eyebrow">A LITTLE PEEK INSIDE</span><h2>Fresh from <em>our stories.</em></h2>
+    <p>Tap a bubble to see Asya’s featured treat and customer stories 👇</p>
+    <div class="stories" id="stories"></div>
+  </section>
+
+  <!-- PICKUP -->
+  <section id="pickup" class="pickup">
+    <span class="section-eyebrow">COME SAY HELLO</span><h2>Your treats, <em>your pickup.</em></h2>
+    <div class="pickup-grid">
+      <div class="pickup-card">
+        <h3>🏠 Where to collect</h3>
+        <p><b>Asya Bakes, Melur</b><br>Near Madurai, Tamil Nadu<br><span id="pickupAddr">Sabura Yasmin, 1/I Bharathiar puram, Chokkampatti, Melur, Madurai 624615</span></p>
+        <a class="btn btn-primary" id="mapsLink" href="https://www.google.com/maps/search/?api=1&amp;query=Sabura%20Yasmin%2C%201%2FI%20Bharathiar%20puram%2C%20Chokkampatti%2C%20Melur%2C%20Madurai%20624615" target="_blank" rel="noopener">🧭 Get directions</a>
+      </div>
+      <div class="pickup-card">
+        <h3>🕙 Pickup time</h3>
+        <p>Choose a preferred date and time at checkout. Asya will confirm availability on WhatsApp.</p>
+        <p class="notice">⚠️ <b>We don't offer home / courier delivery</b> right now — all orders are local pickup in Melur. Thank you for understanding! 💛</p>
+      </div>
+      <div class="pickup-card">
+        <h3>📋 How ordering works</h3>
+        <ol class="steps">
+          <li>Pick treats &amp; choose grams / quantity</li>
+          <li>Add your name, phone &amp; pickup time</li>
+          <li>Send order on WhatsApp &amp; collect fresh!</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p><b>Asya Bakes</b> • Melur, near Madurai, Tamil Nadu • Pickup only — no delivery</p>
+  <p><button class="link-btn" id="adminLink">🔒 Admin login (Asya only)</button></p>
+</footer>
+
+<!-- PRODUCT MODAL -->
+<div class="modal hidden" id="productModal">
+  <div class="modal-box">
+    <button class="close" data-close="productModal">✕</button>
+    <div class="pm-grid">
+      <img id="pmImg" alt="">
+      <div class="pm-body">
+        <span class="badge" id="pmBadge"></span>
+        <h3 id="pmName"></h3>
+        <p class="pm-price" id="pmPrice"></p>
+        <p id="pmDesc"></p>
+        <p class="pm-notes" id="pmNotes"></p>
+
+        <div id="pmGramWrap">
+          <label>Choose weight (grams)</label>
+          <div class="gram-row" id="pmGrams"></div>
+          <input type="range" id="pmRange" min="100" max="1000" step="50" value="200">
+          <p class="range-label"><b id="pmGramLabel">200g</b> • <span id="pmUnitPrice"></span></p>
+        </div>
+
+        <label>Quantity</label>
+        <div class="qty-row">
+          <button id="pmMinus">−</button><span id="pmQty">1</span><button id="pmPlus">+</button>
+          <span class="pm-total">Total: <b id="pmTotal">₹0</b></span>
+        </div>
+
+        <label>Note for Asya (gift message, less sweet, etc.)</label>
+        <input id="pmNote" type="text" placeholder="e.g. Happy Birthday Priya! 🎂" maxlength="120">
+
+        <button class="btn btn-primary big" id="pmAdd">🛒 Add to cart</button>
+        <p class="pickup-reminder">🛍️ Pickup in Melur only — no delivery</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CART DRAWER -->
+<div class="drawer hidden" id="cartDrawer">
+  <div class="drawer-box">
+    <div class="drawer-head"><h3>🛒 Your order</h3><button class="close" data-close="cartDrawer">✕</button></div>
+    <div id="cartItems"></div>
+    <div class="cart-total">Total: <b id="cartTotal">₹0</b></div>
+    <p class="notice">🛍️ <b>Pickup only in Melur</b> — we don't offer home / courier delivery. You'll choose your pickup date &amp; time next.</p>
+    <button class="btn btn-primary big" id="checkoutBtn">Continue to pickup details →</button>
+  </div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal hidden" id="checkoutModal">
+  <div class="modal-box narrow">
+    <button class="close" data-close="checkoutModal">✕</button>
+    <h3>📦 Pickup details</h3>
+    <p class="notice">🛍️ <b>Pickup only — no delivery.</b> Please collect from Melur at your chosen time.</p>
+    <form id="checkoutForm">
+      <label>Your name *</label><input id="coName" required placeholder="e.g. Priya Sharma">
+      <label>Phone / WhatsApp number *</label><input id="coPhone" required inputmode="tel" placeholder="10-digit mobile number" pattern="[0-9+ ]{10,15}">
+      <label>Pickup date *</label><input id="coDate" type="date" required>
+      <label>Pickup time *</label>
+      <select id="coTime" required>
+        <option value="">Choose a time…</option>
+        <option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option>
+        <option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option>
+        <option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option><option>7:00 PM</option>
+      </select>
+      <label>Anything else? (occasion, gift note…)</label>
+      <textarea id="coNotes" rows="2" placeholder="e.g. Birthday treat, please add a candle 🎂"></textarea>
+      <div class="summary" id="coSummary"></div>
+      <button class="btn btn-whats big" type="submit">💬 Review WhatsApp order</button>
+    </form>
+    <div id="orderDone" class="hidden">
+      <h4>🎉 Order ready to send!</h4><p>Your order is not sent yet. Tap below and send the message in WhatsApp; Asya will confirm your pickup.</p>
+      <div class="summary" id="doneSummary"></div>
+      <a class="btn btn-whats big" id="doneWhats" href="#" target="_blank" rel="noopener">💬 Send on WhatsApp</a>
+      <button class="btn btn-ghost big" id="startNewOrder" type="button">Clear cart and start a new order</button>
+      <button class="btn btn-ghost big" data-close="checkoutModal">Keep browsing</button>
+    </div>
+  </div>
+</div>
+
+<!-- STORY VIEWER -->
+<div class="story-viewer hidden" id="storyViewer">
+  <div class="sv-progress" id="svProgress"></div>
+  <img id="svImg" alt="">
+  <div class="sv-text" id="svText"></div>
+  <button class="sv-nav prev" id="svPrev">‹</button>
+  <button class="sv-nav next" id="svNext">›</button>
+  <button class="close light" id="svClose">✕</button>
+</div>
+
+<!-- ADMIN LOGIN -->
+<div class="modal hidden" id="loginModal">
+  <div class="modal-box narrow">
+    <button class="close" data-close="loginModal">✕</button>
+    <h3>🔒 Asya's Admin</h3>
+    <p>This is a demo login, not secure protection. Do not store private information here.</p>
+    <form id="loginForm">
+      <label for="loginUser">Admin user ID</label>
+      <input id="loginUser" required autocomplete="username" placeholder="Enter user ID">
+      <label for="loginPass">Admin password</label>
+      <input id="loginPass" type="password" required autocomplete="current-password" placeholder="Enter password">
+      <button class="btn btn-primary big" type="submit">Enter admin →</button>
+    </form>
+  </div>
+</div>
+
+<!-- ADMIN PANEL -->
+<div class="admin hidden" id="adminPanel">
+  <div class="admin-head">
+    <h2>👩‍🍳 Asya's Control Centre</h2>
+    <button class="btn btn-ghost" id="adminExit">← Back to shop</button>
+  </div>
+  <nav class="admin-tabs" id="adminTabs">
+    <button data-tab="home" class="active">✦ Home</button>
+    <button data-tab="orders">📦 Orders</button>
+    <button data-tab="products">🍰 Products &amp; Rates</button>
+    <button data-tab="reviews">💬 Reviews</button>
+    <button data-tab="social">📱 7-Day Social Planner</button>
+    <button data-tab="finance">💰 Profit &amp; Loss</button>
+    <button data-tab="settings">⚙️ Settings</button>
+  </nav>
+
+  <section class="admin-page admin-home" id="tab-home">
+    <div class="admin-welcome"><span class="section-eyebrow">ASYA BAKES · YOUR WORKSPACE</span><h3>Good things start here.</h3><p>A little overview of your bakery, right from your phone.</p><span class="admin-date" id="adminToday"></span></div>
+    <div class="admin-summary" id="adminSummary"></div>
+    <div class="admin-home-heading"><div><span class="section-eyebrow">WHAT WOULD YOU LIKE TO DO?</span><h3>Quick actions</h3></div></div>
+    <div class="quick-actions">
+      <button data-go="orders" data-manual="true"><span>＋</span><b>Add an order</b><small>Record a WhatsApp order</small></button>
+      <button data-go="products" data-add="true"><span>▤</span><b>Add a product</b><small>Update your menu</small></button>
+      <button data-go="products"><span>◉</span><b>Change a photo</b><small>Keep your menu fresh</small></button>
+      <button data-go="finance"><span>₹</span><b>Add an expense</b><small>Track your spending</small></button>
+    </div>
+    <p class="admin-local-note">ℹ️ This demo saves data only on this device. WhatsApp orders from customers must be added here manually. Login and financial data are not secure.</p>
+  </section>
+
+  <section class="admin-page hidden" id="tab-orders">
+    <span class="section-eyebrow">PICKUPS IN MELUR</span><h3>Your orders</h3>
+    <p class="photo-help">WhatsApp orders do not appear automatically. Add them below to track them on this phone.</p>
+    <details class="add-product" id="manualOrderDetails"><summary>＋ Add an order from WhatsApp</summary>
+      <form id="manualOrderForm" class="form-grid">
+        <label for="manualName">Customer name</label><input id="manualName" required maxlength="100" placeholder="Customer name">
+        <label for="manualPhone">Phone number</label><input id="manualPhone" type="tel" required maxlength="20" placeholder="Phone number">
+        <label for="manualDate">Pickup date</label><input id="manualDate" type="date" required>
+        <label for="manualTime">Pickup time</label><input id="manualTime" type="time" required>
+        <label for="manualItems">Items ordered</label><textarea id="manualItems" required maxlength="500" placeholder="e.g. 2 Nutella brownie tubs"></textarea>
+        <label for="manualTotal">Total ₹</label><input id="manualTotal" type="number" min="0" step="0.01" inputmode="decimal" required placeholder="Total amount">
+        <label for="manualNotes">Extra notes (optional)</label><textarea id="manualNotes" maxlength="500" placeholder="Allergies, gift notes, etc."></textarea>
+        <button class="btn btn-primary" type="submit">Save order on this phone</button>
+      </form>
+    </details>
+    <div class="row">
+      <label>Show:</label>
+      <select id="orderFilter"><option value="all">All orders</option><option>New</option><option>Preparing</option><option>Ready for Pickup</option><option>Completed</option></select>
+      <span id="orderCount"></span>
+    </div>
+    <div id="ordersList"></div>
+  </section>
+
+  <section class="admin-page hidden" id="tab-products">
+    <div class="admin-intro"><span class="section-eyebrow">YOUR MENU, YOUR WAY</span><h3>Make your menu shine.</h3><p>Search your items, update a price or tap “Change photo”. Changes are saved in this browser only.</p><div id="menuStats" class="menu-stats"></div></div>
+    <details class="add-product"><summary>＋ Add a new item</summary>
+    <form id="addProductForm" class="form-grid">
+      <input id="npName" required placeholder="Item name e.g. Red Velvet Brownie">
+      <select id="npCat"><option value="brownies">🍫 Brownies</option><option value="cupcakes">🧁 Cupcakes</option><option value="waffles">🧇 Waffles</option><option value="cookies">🍪 Cookies</option></select>
+      <input id="npPrice" type="number" min="1" required placeholder="Price in ₹">
+      <label for="npUnit">Price applies to</label><select id="npUnit"><option value="piece">One item / tub</option><option value="100g">100 grams</option></select>
+      <input id="npDesc" placeholder="Short description">
+      <input id="npNotes" placeholder="Notes e.g. Contains nuts • Eggless option">
+      <label class="file-label">📷 Upload photo <input id="npImg" type="file" accept="image/*"></label>
+      <button class="btn btn-primary">➕ Add item</button>
+    </form>
+    </details>
+    <div class="admin-list-heading"><div><span class="section-eyebrow">YOUR COLLECTION</span><h3>All menu items</h3></div><label class="admin-search"><span class="sr-only">Search menu items</span><input type="search" id="adminProductSearch" placeholder="Search your menu…"></label></div>
+    <p class="photo-help">For best results use a clear square photo. Images are resized to save space on this device.</p>
+    <div id="adminProducts"></div>
+  </section>
+
+  <section class="admin-page hidden" id="tab-reviews">
+    <h3>Add a customer review (Story)</h3>
+    <form id="addReviewForm" class="form-grid">
+      <input id="nrName" required placeholder="Customer name">
+      <input id="nrText" required placeholder="Review text">
+      <label class="file-label">📷 Upload WhatsApp / Instagram screenshot <input id="nrImg" type="file" accept="image/*"></label>
+      <button class="btn btn-primary">➕ Add review</button>
+    </form>
+    <div id="adminReviews"></div>
+  </section>
+
+  <section class="admin-page hidden" id="tab-social">
+    <h3>📱 7-Day Rotating Social Planner</h3>
+    <p>One fresh post idea per day — the week rotates automatically. Tick “Done” as you post! Sized for Instagram Stories &amp; WhatsApp Status (9:16).</p>
+    <div class="row"><label>Week starting:</label><input type="date" id="plannerWeek"></div>
+    <div id="planner" class="planner"></div>
+  </section>
+
+  <section class="admin-page hidden" id="tab-finance">
+    <h3>💰 Profit &amp; Loss (demo)</h3>
+    <div class="finance-cards" id="financeCards"></div>
+    <h4>Add an expense</h4>
+    <form id="addExpenseForm" class="form-grid">
+      <input id="exLabel" required placeholder="e.g. Chocolate, butter, packaging">
+      <input id="exAmount" type="number" min="1" required placeholder="Amount ₹">
+      <input id="exDate" type="date" required>
+      <button class="btn btn-primary">➕ Add expense</button>
+    </form>
+    <div id="expensesList"></div>
+    <h4>Monthly summary</h4>
+    <div id="monthlyTable"></div>
+    <div class="row">
+      <button class="btn btn-primary" id="pdfBtn">📄 Download PDF report</button>
+      <button class="btn btn-ghost" id="csvBtn">📊 Download CSV</button>
+    </div>
+  </section>
+
+  <section class="admin-page hidden" id="tab-settings">
+    <h3>⚙️ Settings</h3>
+    <p class="notice">Demo only: this browser stores your data locally. The login is not secure and orders are not shared between devices.</p>
+    <form id="settingsForm" class="form-grid">
+      <label>WhatsApp number (with country code, e.g. 919876543210)</label>
+      <input id="setWhats" placeholder="919876543210">
+      <label>Pickup address line</label>
+      <input id="setAddr" placeholder="Enter the pickup address">
+      <label>New admin password</label>
+      <input id="setPass" type="password" placeholder="Leave blank to keep current">
+      <button class="btn btn-primary">💾 Save settings</button>
+    </form>
+    <hr>
+    <button class="btn btn-danger" id="resetBtn">🗑️ Reset all demo data</button>
+  </section>
+</div>
+
+<div class="toast hidden" id="toast"></div>
+
+<script src="js/app.js?v=review-8"></script>
+</body>
+</html>

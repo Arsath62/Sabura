@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help shape Asya Bakes</title>
+<link rel="stylesheet" href="css/style.css?v=review-form-1">
+<style>
+.review-wrap{max-width:760px;margin:auto;padding:30px 18px 70px}.review-header{background:#392217;border-radius:24px;color:#fff8ea;padding:28px;display:flex;gap:18px;align-items:center}.review-header img{width:70px;height:70px;border-radius:50%;border:2px solid #d6b35f}.review-header h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:4px 0}.review-header p{color:#e6d1ab;margin:8px 0 0}.review-card{margin-top:20px;padding:clamp(20px,5vw,36px);background:#fff;border:1px solid #e8d7b9;border-radius:22px;box-shadow:0 8px 0 #e9dbc0}.review-card h2{font-size:27px}.review-card label{margin-top:20px}.review-card textarea{min-height:95px;resize:vertical}.review-card small{display:block;color:#715b46}.review-output{margin-top:18px}.review-output textarea{font-size:14px;min-height:120px;overflow-wrap:anywhere}.review-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.review-links .btn{flex:1;min-width:180px}.notice a{color:#8d1c24}.review-card input,.review-card textarea{width:100%}.review-footer{text-align:center;color:#735b46;margin-top:28px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="topbar"><span>ASYA BAKES · PROTOTYPE REVIEW</span><a href="./index.html">View the website ↗</a></div>
+<main class="review-wrap">
+ <header class="review-header"><img src="assets/asya-logo.png" alt="Asya Bakes logo"><div><span class="section-eyebrow" style="color:#e2bd70">MADE FOR YOU, ASYA</span><h1>Let’s make it yours.</h1><p>Have a look at your website and tell us what you’d like to change.</p></div></header>
+ <section class="review-card">
+  <h2>A little note before you begin</h2>
+  <p>Open the prototype, look around, then come back here to share your thoughts. You can leave any question blank.</p>
+  <p class="notice">This is a public prototype, not a live shop. Do not enter passwords, customer details, financial information or other private information. Your answers are included in the link you share; anyone with that link can read them.</p>
+  <a class="btn btn-primary" href="./index.html" target="_blank" rel="noopener">Explore the prototype ↗</a>
+ </section>
+ <section class="review-card">
+  <span class="section-eyebrow">YOUR THOUGHTS</span><h2>Tell us what you think.</h2>
+  <form id="reviewForm">
+   <label for="design">How do you feel about the look and colours?</label><textarea id="design" maxlength="500" placeholder="What do you love? What would you change?"></textarea>
+   <label for="menu">Are the products, prices and sizes right?</label><textarea id="menu" maxlength="500" placeholder="List any corrections or missing items."></textarea>
+   <label for="photos">What photos or logo should we use?</label><textarea id="photos" maxlength="400" placeholder="Tell us what to replace. Send photos separately in chat."></textarea>
+   <label for="pickup">Are the pickup details and ordering steps correct?</label><textarea id="pickup" maxlength="400" placeholder="Tell us about pickup times or anything to change."></textarea>
+   <label for="admin">What would make the admin easier for you?</label><textarea id="admin" maxlength="400" placeholder="Think about how you’ll use it on your phone."></textarea>
+   <label for="other">Anything else?</label><textarea id="other" maxlength="400" placeholder="Any ideas or wishes for your website?"></textarea>
+   <button class="btn btn-primary big" type="submit">Create my feedback link ↗</button>
+  </form>
+  <div id="result" class="review-output hidden" aria-live="polite"><h3>Your feedback link is ready</h3><p>Copy this link and send it to your brother. He can paste it into the chat.</p><label for="shareLink">Link containing your answers</label><textarea id="shareLink" readonly></textarea><div class="review-links"><button class="btn btn-primary" id="copyLink" type="button">Copy link</button><a class="btn btn-ghost" id="shareWhats" target="_blank" rel="noopener">Share on WhatsApp ↗</a></div><p id="copyStatus" role="status"></p></div>
+ </section>
+ <p class="review-footer">Made with love for Asya Bakes · Melur pickup only</p>
+</main>
+<script>
+const fields=['design','menu','photos','pickup','admin','other'];
+const form=document.querySelector('#reviewForm'),output=document.querySelector('#result'),link=document.querySelector('#shareLink'),status=document.querySelector('#copyStatus');
+try{const saved=new URLSearchParams(location.hash.slice(1));for(const id of fields){const value=saved.get(id);if(value!==null)document.getElementById(id).value=value}}catch(e){}
+form.addEventListener('submit',event=>{event.preventDefault();const params=new URLSearchParams();fields.forEach(id=>{const value=document.getElementById(id).value.trim();if(value)params.set(id,value)});if(!params.toString()){status.textContent='Please answer at least one question first.';output.classList.remove('hidden');link.value='';document.querySelector('#shareWhats').removeAttribute('href');return}const url=new URL(location.href);url.hash=params.toString();link.value=url.href;document.querySelector('#shareWhats').href='https://wa.me/?text='+encodeURIComponent('Here is my Asya Bakes feedback: '+url.href);status.textContent='';output.classList.remove('hidden');output.scrollIntoView({behavior:'smooth',block:'nearest'})});
+document.querySelector('#copyLink').addEventListener('click',async()=>{if(!link.value)return;try{await navigator.clipboard.writeText(link.value);status.textContent='Copied! Now paste the link into your message.'}catch(e){link.focus();link.select();status.textContent='Select and copy the link above, then paste it into your message.'}});
+</script>
+</body></html>
