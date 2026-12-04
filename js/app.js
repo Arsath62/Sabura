@@ -362,6 +362,18 @@ function renderAdminProducts(){
  });
 }
 $('#adminProductSearch').oninput=renderAdminProducts;
+$('#shareMenu').onclick=async()=>{
+ const status=$('#shareMenuStatus');
+ // Only product fields are exported: never include orders, settings or finances.
+ const products=db.products.map(({id,name,cat,price,unit,stock,badge,img,desc,notes})=>({id,name,cat,price,unit,stock,badge,img,desc,notes}));
+ const blob=new Blob([JSON.stringify({format:'asya-bakes-menu',version:1,products},null,2)],{type:'application/json'});
+ const file=new File([blob],'asya-bakes-menu.json',{type:'application/json'});
+ if(navigator.canShare&&navigator.share&&navigator.canShare({files:[file]})){
+  try{await navigator.share({title:'Asya Bakes menu',text:'My updated menu and photos',files:[file]});status.textContent='Share completed. Send the file to your brother so he can upload it in chat.';return}catch(error){if(error.name==='AbortError'){status.textContent='Sharing cancelled. Tap again to share your menu.';return}}
+ }
+ const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='asya-bakes-menu.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+ status.textContent='Menu file downloaded. Find asya-bakes-menu.json in Files or Downloads and send it to your brother.';
+};
 $('#addProductForm').onsubmit=async e=>{e.preventDefault();
  const file=$('#npImg').files[0];let img='assets/bakes-menu.jpg';
  try{if(file)img=await preparePhoto(file);
